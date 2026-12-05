@@ -7,6 +7,7 @@ public class Main {
 
         while (true) {
             menu();
+            System.out.println("-------");
             System.out.print("enter your choose: ");
             int choose = Integer.valueOf(scanner.nextLine());
             System.out.println("-------");   // 7 times
@@ -16,6 +17,11 @@ public class Main {
                 input = enterString();
             } else if (choose == 2) {
                 count(input);
+            } else if (choose == 3) {
+                toReverseAndPalindrome(input);
+            } else if (choose == 0) {
+                System.out.println("Good bye");
+                break;
             }
         }
 
@@ -31,13 +37,17 @@ public class Main {
         System.out.println("0) Exit");
     }
 
+    // 1
     public static String enterString() {
         System.out.print("enter string: ");
         String text = scanner.nextLine();
         return text;
     }
 
+    // 2
     public static void count(String text) {
+        System.out.println(text);
+        System.out.println("-------");
         System.out.println("with spaces: ");
         int count_1 = text.length();
         System.out.println(count_1);
@@ -50,6 +60,39 @@ public class Main {
         String[] array = text.split(" ");
         System.out.println(array.length);
 
-        
+        char[] ch = text.toCharArray();
+        int countOfVowels = 0;
+        int upperCases = 0;
+        for (char c : ch) {
+            if (Character.isUpperCase(c)) {
+                upperCases += 1;
+            } 
+            c = Character.toLowerCase(c);
+            if (c == 'a' || c == 'e' || c == 'i' || c == 'e' || c == 'o') {
+                countOfVowels += 1;
+            }
+
+        }
+        System.out.println("number of vowels are: " + countOfVowels);
+        System.out.println("number of uppercases are: " + upperCases);
+        System.out.println("-------"); // 7 times
+
+
+    }
+
+    // reverse and palindrome
+    public static void toReverseAndPalindrome(String text) {
+        char[] charArray = text.toCharArray();
+        char[] charArray_2 = new char[charArray.length];
+
+        for (int i = charArray.length - 1; i >= 0; i--) {
+            charArray_2[charArray.length - (i + 1)] = charArray[i];
+        }
+
+        String reverseOne = String.valueOf(charArray_2);
+        System.out.println("Reverse is: " + reverseOne);
+
+        if (charArray.equals(charArray_2)) System.out.println("Palindrome");
+        else System.out.println("Not palindrome");
     }
 }
