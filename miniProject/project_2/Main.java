@@ -92,7 +92,7 @@ public class Main {
         String reverseOne = String.valueOf(charArray_2);
         System.out.println("Reverse is: " + reverseOne);
 
-        if (charArray.equals(charArray_2)) System.out.println("Palindrome");
+        if (text.equals(reverseOne)) System.out.println("Palindrome");
         else System.out.println("Not palindrome");
     }
 }
