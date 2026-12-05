@@ -19,6 +19,8 @@ public class Main {
                 count(input);
             } else if (choose == 3) {
                 toReverseAndPalindrome(input);
+            } else if (choose == 4) {
+                StringToCapitalize(input);
             } else if (choose == 0) {
                 System.out.println("Good bye");
                 break;
@@ -77,7 +79,6 @@ public class Main {
         System.out.println("number of uppercases are: " + upperCases);
         System.out.println("-------"); // 7 times
 
-
     }
 
     // reverse and palindrome
@@ -94,5 +95,19 @@ public class Main {
 
         if (text.toLowerCase().equals(reverseOne.toLowerCase())) System.out.println("Palindrome");
         else System.out.println("Not palindrome");
+    }
+
+    // Capitalize
+    public static void StringToCapitalize(String text) {
+        String[] arrayText = text.split(" ");
+        for (int i = 0; i < arrayText.length; i++) {
+            // it will change in every step.
+            char[] characterOfArray = arrayText[i].toCharArray();   
+            characterOfArray[0] = Character.toUpperCase(characterOfArray[0]);
+            String text1 = String.valueOf(characterOfArray);
+            arrayText[i] = text1;
+        }
+
+        for (String str : arrayText) System.out.println(str);
     }
 }
