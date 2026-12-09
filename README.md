@@ -1,11 +1,9 @@
-# Java Learning Journey
+# Road to Learn Java
 
-My main repository for learning Java: university-level exercises from the **Helsinki Java Programming MOOC**, plus hands-on projects built after each major topic.
+My main repository for learning Java. It has two parts:
 
-The repository has two sections:
-
-1. **Exercises**: the Helsinki MOOC exercises, solved in order.
-2. **Projects**: small projects I build after finishing a topic (for example arrays or classes), each one reviewed like a code review at work.
+1. **`Exercise_Repo/`**: exercises from the **University of Helsinki Java Programming MOOC**, solved in order. They are well designed: small, focused on one idea, and each one builds on the previous.
+2. **`miniProject/`**: projects I build after finishing a topic (arrays, strings, classes, ...). Each project is defined as a spec, written by me, and then reviewed like a pull request.
 
 ---
 
@@ -14,71 +12,65 @@ The repository has two sections:
 ```
 .
 ├── README.md
-├── exercises/
-│   ├── 01-<exercise-name>/
-│   │   ├── README.md        # the exercise text
-│   │   └── src/             # my solution
-│   ├── 02-<exercise-name>/
-│   └── ...
-└── projects/
-    ├── <project-name>/
-    │   ├── README.md        # goal, requirements, status
-    │   └── src/
-    └── ...
+├── Exercise_Repo/
+│   ├── series_1/
+│   │   ├── a_exercise_0/ ... a_exercise_1/
+│   │   └── exercise_0/ ... exercise_46/
+│   ├── series_2/
+│   │   └── exercise_1/ ... exercise_8/
+│   └── series_3/
+│       └── 01-ex/ ... 12-ex/
+└── miniProject/
+    ├── project_1/
+    └── project_2/
 ```
 
+Every exercise folder contains the exercise text (`.md` or `.txt`) and my solution (`Main.java`, plus extra classes when the exercise needs them).
+
 ---
 
-## 1. Exercises
+## 1. Exercises (`Exercise_Repo/`)
 
-The exercises are taken from the Helsinki MOOC and solved **in the original order**. They are well designed: each one is small, focused on one idea, and builds on the previous ones.
+The exercises are grouped into series, in the order I solved them.
 
-**Rules I follow:**
+| Series | Folders | What it covers |
+|--------|---------|----------------|
+| `series_1` | `a_exercise_0`, `a_exercise_1`, `exercise_0` – `exercise_46` | First round of practice: basics, conditions, loops, arrays, and some early class exercises. A few exercises are written in Persian. |
+| `series_2` | `exercise_1` – `exercise_8` | Strings and reading input: repeating a string, comparing strings, login check, splitting by spaces, reading until an empty line, finding the oldest person, longest name and average birth year. |
+| `series_3` | `01-ex` – `12-ex` | Classes and objects: `Whistle`, `DecreasingCounter`, `Debt`, `Song`, `Gauge`, `Agent` (`toString`), `Multiplier`, `Statistics`, `PaymentCard`, `Items`, `PersonalInformationCollection`. |
 
-- One folder per exercise, numbered in the order I solve them.
-- The exercise text is saved as `README.md` inside its folder, exactly as given.
-- The solution goes in `src/`.
-- I solve the exercise myself first and only then compare with other approaches.
+**How I work through them:**
+
+- I solve each exercise myself first, then compare with other approaches.
 - I run the sample output from the exercise text and check that mine matches exactly.
-
-### Progress
-
-| # | Exercise | Status |
-|---|----------|--------|
-| 01 | Searching from an array | ☐ |
-| 02 | Sum of an array | ☐ |
-| 03 | Printing an array | ☐ |
-| 04 | Printing stars | ☐ |
-| ... | ... | ... |
-
-Status: ☐ not started, ◐ in progress, ☑ done.
+- The exercise text is saved next to the solution, exactly as given.
 
 ---
 
-## 2. Projects
+## 2. Projects (`miniProject/`)
 
-After I finish a topic (for example **arrays** or **classes**), I ask for a project that uses it. The project is defined as a short spec: goal, requirements, example input and output. I write it myself, then it gets reviewed the way a senior developer would review a pull request.
+After I finish a topic, I ask for a project that uses it. Each project has a `README.md` with the goal and the steps, and I write the code myself.
+
+| Project | Folder | Practices |
+|---------|--------|-----------|
+| Student Grade Manager: a menu-driven console app to add, list, search and remove students and show grade statistics | `project_1` | loops, conditionals, arrays, `ArrayList` |
+| Text Analyzer: a menu-driven console app with counts, reverse and palindrome check, word frequency, find and replace | `project_2` | Strings, loops, conditionals, `ArrayList` |
 
 **Workflow:**
 
 1. Finish a topic in the exercises.
 2. Get a project spec for that topic.
-3. Create `projects/<project-name>/` and write the spec into its `README.md`.
-4. Build it in `src/`.
-5. Get a review, fix the feedback, and mark it done below.
+3. Create `miniProject/project_N/` and put the spec in its `README.md`.
+4. Build it in `Main.java` (and extra classes if needed).
+5. Get a review, fix the feedback.
 
-### Project list
-
-| Project | Topic it practices | Status |
-|---------|--------------------|--------|
-| *(first project goes here)* | | ☐ |
+**Next:** a project for classes and objects, after `series_3`.
 
 ---
 
 ## Tech
 
-- Java (JDK version of my setup)
-- Plain `javac` / IDE, no frameworks at this stage
+- Java, plain `javac` / VS Code, no frameworks at this stage
 
 ## Goal
 
