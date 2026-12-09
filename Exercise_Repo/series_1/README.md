@@ -1,2 +1,0 @@
-# roadToLearnJava
-hi baran
