@@ -18,8 +18,10 @@ My main repository for learning Java. It has two parts:
 │   │   └── exercise_0/ ... exercise_46/
 │   ├── series_2/
 │   │   └── exercise_1/ ... exercise_8/
-│   └── series_3/
-│       └── 01-ex/ ... 12-ex/
+│   ├── series_3/
+│   │   └── 01-ex/ ... 14-ex/
+│   └── series_4/
+│       └── 01-ex/ ... 02-ex/
 └── miniProject/
     ├── project_1/
     └── project_2/
@@ -37,7 +39,8 @@ The exercises are grouped into series, in the order I solved them.
 |--------|---------|----------------|
 | `series_1` | `a_exercise_0`, `a_exercise_1`, `exercise_0` – `exercise_46` | First round of practice: basics, conditions, loops, arrays, and some early class exercises. A few exercises are written in Persian. |
 | `series_2` | `exercise_1` – `exercise_8` | Strings and reading input: repeating a string, comparing strings, login check, splitting by spaces, reading until an empty line, finding the oldest person, longest name and average birth year. |
-| `series_3` | `01-ex` – `12-ex` | Classes and objects: `Whistle`, `DecreasingCounter`, `Debt`, `Song`, `Gauge`, `Agent` (`toString`), `Multiplier`, `Statistics`, `PaymentCard`, `Items`, `PersonalInformationCollection`. |
+| `series_3` | `01-ex` – `14-ex` | Classes and objects: `Whistle`, `DecreasingCounter`, `Debt`, `Song`, `Gauge`, `Agent` (`toString`), `Multiplier`, `Statistics`, `PaymentCard`, `Items`, `PersonalInformationCollection`, `TelevisionProgram`, `Book`. |
+| `series_4` | `01-ex` – `02-ex` | Reading files: print the contents of a file chosen by the user, and read a guest list from a file. |
 
 **How I work through them:**
 
@@ -64,7 +67,7 @@ After I finish a topic, I ask for a project that uses it. Each project has a `RE
 4. Build it in `Main.java` (and extra classes if needed).
 5. Get a review, fix the feedback.
 
-**Next:** a project for classes and objects, after `series_3`.
+**Next:** a project for classes and objects, covering `series_3`.
 
 ---
 
